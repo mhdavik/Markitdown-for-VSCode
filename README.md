@@ -50,7 +50,3 @@ Sebelum memulai, pastikan Anda telah menginstal:
 ## 📄 Contoh
 
 Jika Anda memiliki file `materi-pertemuan-10.pdf`, cukup jalankan script dan ketik `materi-pertemuan-10.pdf` saat diminta. Script akan menghasilkan file `materi-pertemuan-10.md`.
-
-## 📝 Lisensi
-
-[Pilih lisensi Anda, misal: MIT]
