@@ -20,7 +20,7 @@ Sebelum memulai, pastikan Anda telah menginstal:
 1. **Clone repositori ini** (atau unduh kodenya):
 
    ```bash
-   git clone <url-repositori-anda>
+   gh repo clone mhdavik/Markitdown-for-VSCode
    cd "VSCode Markitdown"
    ```
 
@@ -49,4 +49,4 @@ Sebelum memulai, pastikan Anda telah menginstal:
 
 ## 📄 Contoh
 
-Jika Anda memiliki file `materi-pertemuan-10.pdf`, cukup jalankan script dan ketik `materi-pertemuan-10.pdf` saat diminta. Script akan menghasilkan file `materi-pertemuan-10.md`.
+Jika Anda memiliki file `materi-pertemuan-10.pdf`, cukup jalankan script main-markitdown.py dan ketik `materi-pertemuan-10.pdf` pada terminal saat diminta. Script akan menghasilkan file `materi-pertemuan-10.md`.
